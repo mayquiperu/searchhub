@@ -1,9 +1,5 @@
 ![SearchHub](assets/img/searchhub-logo.png)
 
-# SearchHub
-
-> Antes llamado *GE Buscador para Elementor*.
-
 Buscador para WordPress con widget de Elementor y shortcodes. Encuentra **colegios de la feria virtual**, **productos de WooCommerce** y **páginas** (incluido el contenido hecho con Elementor).
 
 Hecho por [mayquiperu](https://mayquiperu.com).
