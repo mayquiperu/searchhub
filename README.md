@@ -1,3 +1,5 @@
+![SearchHub](assets/img/searchhub-logo.png)
+
 # SearchHub
 
 > Antes llamado *GE Buscador para Elementor*.
