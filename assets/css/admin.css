@@ -1,0 +1,141 @@
+/* SearchHub - página de administración (by mayquiperu) */
+:root {
+	--sh-navy: #14315c;
+	--sh-navy-dark: #0e2444;
+	--sh-orange: #f4761f;
+	--sh-orange-dark: #dd6412;
+	--sh-bg: #f4f6f9;
+	--sh-card: #ffffff;
+	--sh-border: #e3e8ef;
+	--sh-text: #1f2937;
+	--sh-muted: #6b7280;
+	--sh-radius: 10px;
+}
+
+.sh-admin-wrap { max-width: 1180px; margin-top: 20px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: var(--sh-text); }
+
+/* ---------- Cabecera ---------- */
+.sh-hero {
+	background: linear-gradient(120deg, #0b2744 0%, #103a5c 55%, #123f63 100%);
+	border-radius: 14px;
+	padding: 26px 30px 22px;
+	color: #ffffff;
+	box-shadow: 0 8px 24px rgba(11, 39, 68, .18);
+	margin-bottom: 18px;
+}
+.sh-hero-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.sh-hero-brand { display: flex; align-items: flex-start; gap: 22px; }
+.sh-hero-brand h1 { margin: 0; color: #ffffff; font-size: 28px; font-weight: 700; line-height: 1.2; }
+.sh-hero-logo {
+	display: inline-flex; align-items: center; justify-content: center;
+	background: #ffffff; border-radius: 8px; padding: 8px 12px; margin-top: 6px;
+}
+.sh-hero-logo img { display: block; height: 40px; width: auto; }
+.sh-hero-version {
+	font-size: 12px; color: #cfe0ef; border: 1px solid rgba(255,255,255,.35);
+	border-radius: 999px; padding: 6px 14px; white-space: nowrap; margin-top: 8px;
+}
+.sh-hero-version strong { color: #ffd2a1; font-weight: 700; }
+.sh-hero-lead { margin: 18px 0 0; color: #c6d8e8; font-size: 13px; line-height: 1.6; }
+
+/* ---------- Pestañas ---------- */
+.sh-tabs {
+	display: flex; gap: 4px; flex-wrap: wrap;
+	background: #ffffff; border: 1px solid #e5e7eb; border-radius: 10px;
+	padding: 8px; margin-bottom: 18px;
+}
+.sh-tab {
+	padding: 9px 18px; font-size: 13px; font-weight: 600;
+	color: #14315c; text-decoration: none; border-radius: 6px;
+	transition: background .15s ease, color .15s ease;
+}
+.sh-tab:hover { background: #eef3f9; color: #14315c; }
+.sh-tab.is-active { background: #14315c; color: #ffffff; }
+.sh-tab.is-active:hover { color: #ffffff; }
+
+/* ---------- Tarjetas ---------- */
+.sh-card {
+	background: var(--sh-card); border: 1px solid var(--sh-border);
+	border-radius: var(--sh-radius); padding: 20px 24px; margin-bottom: 16px;
+}
+.sh-card h3 { margin: 0 0 6px; font-size: 17px; color: var(--sh-navy); }
+.sh-card > .sh-muted { margin-top: 0; }
+.sh-muted { color: var(--sh-muted); font-size: 13px; line-height: 1.6; }
+.sh-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+
+/* ---------- Formularios ---------- */
+.sh-form p { margin: 0 0 14px; }
+.sh-form label { display: block; font-size: 13px; font-weight: 600; color: var(--sh-navy); margin-bottom: 5px; }
+.sh-form input[type="text"],
+.sh-form input[type="number"],
+.sh-form input[type="url"],
+.sh-form select,
+.sh-form textarea {
+	width: 100%; padding: 9px 11px; border: 1px solid #cfd6e0; border-radius: 7px;
+	font-size: 14px; background: #fff; color: var(--sh-text); box-sizing: border-box;
+}
+.sh-form input:focus, .sh-form select:focus, .sh-form textarea:focus {
+	outline: 2px solid rgba(244, 118, 31, .35); border-color: var(--sh-orange);
+}
+.sh-check { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; font-weight: 400 !important; color: var(--sh-text) !important; margin-bottom: 10px; cursor: pointer; }
+.sh-check input { margin: 3px 0 0; flex: 0 0 auto; }
+.sh-check strong { font-weight: 600; }
+.sh-check small { display: block; color: var(--sh-muted); font-size: 12px; margin-top: 2px; }
+.sh-inline { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.sh-inline input[type="number"] { max-width: 120px; }
+.sh-inline select { max-width: 260px; }
+
+/* Caja condicional (comportamiento exacto) */
+.sh-conditional {
+	margin-top: 10px; padding: 14px 16px; background: #f8fafc;
+	border: 1px dashed #cfd6e0; border-radius: 8px;
+}
+.sh-conditional[hidden] { display: none; }
+
+/* Grupo de checkboxes de tipos */
+.sh-types { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.sh-type {
+	display: flex; align-items: flex-start; gap: 10px;
+	border: 1px solid var(--sh-border); border-radius: 8px; padding: 12px 14px;
+	background: #fbfcfe; cursor: pointer;
+}
+.sh-type input { margin: 3px 0 0; flex: 0 0 auto; }
+.sh-type span { display: block; }
+.sh-type strong { font-size: 14px; color: var(--sh-navy); }
+.sh-type small { display: block; color: var(--sh-muted); font-size: 12px; }
+
+/* ---------- Botones ---------- */
+.sh-btn {
+	display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+	padding: 10px 18px; border-radius: 7px; font-size: 14px; font-weight: 600;
+	text-decoration: none; cursor: pointer; border: 1px solid transparent;
+	transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+.sh-btn-primary { background: var(--sh-orange); border-color: var(--sh-orange); color: #ffffff !important; }
+.sh-btn-primary:hover { background: var(--sh-orange-dark); border-color: var(--sh-orange-dark); color: #ffffff !important; }
+.sh-btn-secondary { background: var(--sh-navy); border-color: var(--sh-navy); color: #ffffff !important; }
+.sh-btn-secondary:hover { background: var(--sh-navy-dark); color: #ffffff !important; }
+
+/* ---------- Estado ---------- */
+.sh-status { width: 100%; border-collapse: collapse; font-size: 14px; }
+.sh-status th { text-align: left; width: 220px; color: var(--sh-navy); font-weight: 600; padding: 10px 0; border-bottom: 1px solid #eef1f6; vertical-align: top; }
+.sh-status td { padding: 10px 0; border-bottom: 1px solid #eef1f6; }
+.sh-status tr:last-child th, .sh-status tr:last-child td { border-bottom: 0; }
+.sh-status code { background: #f1f4f9; padding: 3px 8px; border-radius: 5px; font-size: 13px; }
+
+/* ---------- Footer ---------- */
+.sh-footer {
+	display: flex; justify-content: space-between; align-items: center; gap: 12px;
+	flex-wrap: wrap; margin-top: 22px; padding-top: 14px;
+	border-top: 1px solid var(--sh-border);
+	font-size: 13px; color: var(--sh-muted);
+}
+.sh-footer-by { color: var(--sh-orange-dark); font-weight: 700; }
+.sh-footer-version { font-size: 12px; }
+
+@media (max-width: 782px) {
+	.sh-hero { padding: 20px; }
+	.sh-hero-brand { gap: 14px; }
+	.sh-hero-brand h1 { font-size: 22px; }
+	.sh-status th { width: 130px; }
+}
