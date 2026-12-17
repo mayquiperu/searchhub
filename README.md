@@ -10,9 +10,9 @@ El buscador nativo de WordPress no puede encontrar los colegios de la feria virt
 
 ## Características
 
-- Widget **SearchHub** en la categoría *Grupo Eureka* de Elementor.
+- Widget **SearchHub** para colocar el buscador en una pagina, vía Elementor.
 - Widget **SearchHub Icono**: una lupa que lleva a la página de resultados (para el inicio o la cabecera).
-- Tipo de búsqueda por widget: colegios, productos, páginas o todo.
+- Tipo de búsqueda por widget: productos, páginas o todo.
 - Shortcodes para usar el buscador, la página de resultados y el icono sin Elementor.
 - Textos y estilos 100 % editables desde Elementor.
 - Resultados en tarjetas con botón «Comprar» (productos) o «Ver más» (colegios y páginas).
